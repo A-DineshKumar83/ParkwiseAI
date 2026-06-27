@@ -8,21 +8,17 @@
   }
 
   body {
-    /* 🌌 upgraded dark AI theme */
-    background-color: rgb(11, 18, 32);
+    background-color: rgb(10, 10, 26);
     color: rgb(230, 237, 243);
     @apply font-sans antialiased;
   }
 
   select option {
-    background-color: rgb(15, 25, 40);
+    background-color: rgb(22, 16, 41);
     color: rgb(230, 237, 243);
   }
 }
 
-/* =========================
-   🧩 COMPONENT STYLING
-========================= */
 @layer components {
 
   .leaflet-container {
@@ -31,12 +27,11 @@
     border-radius: 12px;
   }
 
-  /* 🗺️ Map popup upgrade */
   .leaflet-popup-content-wrapper {
     @apply rounded-xl shadow-lg;
-    background-color: rgb(15, 25, 40);
+    background-color: rgb(22, 16, 41);
     color: rgb(230, 237, 243);
-    border: 1px solid rgba(0, 217, 255, 0.2);
+    border: 1px solid rgba(168, 85, 247, 0.3);
   }
 
   .leaflet-popup-content {
@@ -50,25 +45,23 @@
     border: none !important;
   }
 
-  /* 🅿️ Card hover effect (VERY IMPORTANT FOR UI) */
   .parking-card {
     background: rgba(255, 255, 255, 0.03);
     backdrop-filter: blur(10px);
-    border: 1px solid rgba(0, 217, 255, 0.15);
+    border: 1px solid rgba(168, 85, 247, 0.15);
     border-radius: 14px;
     transition: all 0.25s ease;
   }
 
   .parking-card:hover {
     transform: scale(1.03);
-    border-color: rgb(0, 217, 255);
-    box-shadow: 0 0 20px rgba(0, 217, 255, 0.2);
+    border-color: rgb(236, 72, 153);
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
   }
 
-  /* 🔘 Primary button */
   .btn-primary {
-    background: linear-gradient(90deg, rgb(0,217,255), rgb(124,255,107));
-    color: rgb(11,18,32);
+    background: linear-gradient(90deg, rgb(168, 85, 247), rgb(236, 72, 153));
+    color: rgb(255, 255, 255);
     border-radius: 12px;
     padding: 10px 16px;
     font-weight: 600;
@@ -77,13 +70,10 @@
 
   .btn-primary:hover {
     transform: scale(1.05);
-    box-shadow: 0 0 15px rgba(0,217,255,0.4);
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.5);
   }
 }
 
-/* =========================
-   ⚡ UTILITIES / ANIMATIONS
-========================= */
 @layer utilities {
 
   .animation-delay-100 { animation-delay: 0.1s; }
@@ -98,15 +88,10 @@
     animation: parkeyPulse 3.2s cubic-bezier(.4,0,.2,1) infinite;
   }
 
-  /* ✨ Glow text effect */
   .text-glow {
-    text-shadow: 0 0 10px rgba(0,217,255,0.4);
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.5);
   }
 }
-
-/* =========================
-   🎞 ANIMATIONS
-========================= */
 
 @keyframes parkeyFloat {
   0%, 100% { transform: translateY(0); }
@@ -117,10 +102,6 @@
   0%, 100% { transform: scale(1); opacity: 0.6; }
   50% { transform: scale(1.05); opacity: 1; }
 }
-
-/* =========================
-   🎉 CONFETTI (IMPROVED)
-========================= */
 
 .confetti-root {
   position: fixed;
@@ -153,23 +134,19 @@
   }
 }
 
-/* =========================
-   📜 SCROLLBAR (MODERN LOOK)
-========================= */
-
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background-color: rgb(15, 25, 40);
+  background-color: rgb(22, 16, 41);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(rgb(0,217,255), rgb(124,255,107));
+  background: linear-gradient(rgb(168, 85, 247), rgb(236, 72, 153));
   border-radius: 10px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgb(0,217,255);
+  background: rgb(168, 85, 247);
 }
